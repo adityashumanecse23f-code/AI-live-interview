@@ -65,7 +65,7 @@ Supports commands such as:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/LokeshRathod125/AI-live-Interviwer.git
+git clone https://github.com/adityashumanecse23f-code/AI-live-Interviwer.git
 cd AI-live-Interviwer
 
 2️⃣ Install Dependencies
@@ -143,10 +143,10 @@ Dashboard analytics
 
 👨‍💻 Author
 
-Lokesh Rathod
-AI & Data Science Enthusiast
+Aditya Humane
+Computer Science & Engineering
 
-GitHub: LokeshRathod125
+GitHub: adityashumanecse23f-code
 
 ⭐ Support
 
